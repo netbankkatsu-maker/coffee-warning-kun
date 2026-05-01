@@ -1,0 +1,16 @@
+{
+  "name": "コーヒー警告君",
+  "short_name": "コーヒー警告",
+  "description": "コーヒーの飲みすぎを防ぐアプリ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf8f0",
+  "theme_color": "#b8621e",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
